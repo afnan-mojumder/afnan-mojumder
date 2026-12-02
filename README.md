@@ -46,29 +46,36 @@
 
 ### 🌐 Upstream Open Source Contributions
 
-I actively contribute upstream to production infrastructure, systems software, and developer tooling:
+**10 merged upstream PRs** so far, plus active PRs across Rust, C/C++ and Python infrastructure:
 
-| Repository | Tech Stack | Contribution Highlight |
-| :--- | :--- | :--- |
-| **[uutils/coreutils](https://github.com/uutils/coreutils)** | `Rust` | Implemented GNU Coreutils 9.12 error-parity diagnostics for cross-device directory fallbacks, delivering a **+20.6% performance speedup** on the `mv_force_overwrite` benchmark (CodSpeed). |
-| **[cloudflare/pingora](https://github.com/cloudflare/pingora)** | `Rust` | Authored dynamic retry policies, asynchronous exponential backoff hooks (`retry_backoff`), and per-session attempt tracking for Cloudflare's high-scale proxy framework. |
-| **[BerriAI/litellm](https://github.com/BerriAI/litellm)** | `Python` | Co-authored upstream PR #49474 implementing bearer auth forwarding and environment secret expansion across Agent-to-Agent (A2A) hops. |
-| **[falcosecurity/libs](https://github.com/falcosecurity/libs)** | `C++` | Preserved layer-4 transport protocols across IPv6-to-IPv4-mapped socket transitions in the Linux kernel security event engine. |
-| **[aya-rs/aya](https://github.com/aya-rs/aya)** | `Rust` | Extended pure-Rust eBPF introspection by exposing program section names across all 29 concrete program types. |
-| **[vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton) / [dxil-spirv](https://github.com/HansKristian-Work/dxil-spirv)** | `C` `C++` | Direct3D 12 to Vulkan translation and SPIR-V compiler fixes (Hull Shader varyings, mesh shader workgroup payloads, barrier scoping). |
-| **[huggingface/trl](https://github.com/huggingface/trl)** | `Python` | Handled Qwen3.5 tool-calling reasoning boundary handling in reinforcement learning training pipelines. |
+| Repository | Tech Stack | Contribution Highlight | Status |
+| :--- | :--- | :--- | :--- |
+| **[vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton) / [dxil-spirv](https://github.com/HansKristian-Work/dxil-spirv)** | `C` `C++` | Direct3D 12 → Vulkan (Proton): memory-type fallback on allocation failure, cheaper swapchain presents, ARC Raiders wave32 workaround, tiling-fallback format properties; DXIL → SPIR-V compiler crash fixes and `IsHelperLane` constant folding. | ✅ **8 merged** |
+| **[BerriAI/litellm](https://github.com/BerriAI/litellm)** | `Python` | Co-authored [#49474](https://github.com/BerriAI/litellm/pull/49474): bearer-auth forwarding across Agent-to-Agent (A2A) hops. | ✅ Merged |
+| **[NeuroTechX/moabb](https://github.com/NeuroTechX/moabb)** | `Python` | Normalised `DataStructureMetadata.n_trials` to per-subject counts in the BCI benchmark suite. | ✅ Merged |
+| **[cloudflare/pingora](https://github.com/cloudflare/pingora)** | `Rust` | Dynamic `max_retries`, async `retry_backoff` hook and per-session attempt tracking for Cloudflare's proxy framework. | 🔄 Open |
+| **[openai/tiktoken](https://github.com/openai/tiktoken)** | `Rust` `Python` | Fixed BPE skipping valid merges whose rank is `u32::MAX`. | 🔄 Open |
+| **[pola-rs/polars](https://github.com/pola-rs/polars)** | `Rust` `Python` | Materialise chained `GroupBy.having` predicates as a tuple. | 🔄 Open |
+| **[uutils/coreutils](https://github.com/uutils/coreutils)** | `Rust` | GNU-parity error diagnostics for `mv` cross-device fallbacks (+20.6% on the `mv_force_overwrite` CodSpeed benchmark). | 🔄 Open |
+| **[falcosecurity/libs](https://github.com/falcosecurity/libs)** | `C++` | Preserve the L4 protocol when an IPv6 socket connects to an IPv4-mapped address. | 🔄 Open |
+| **[aya-rs/aya](https://github.com/aya-rs/aya)** | `Rust` | Expose eBPF program section names across all program types. | 🔄 Open |
+| **[llama.cpp](https://github.com/ggml-org/llama.cpp) · [LlamaFactory](https://github.com/hiyouga/LlamaFactory) · [distilabel](https://github.com/argilla-io/distilabel)** | `C++` `Python` | Build fix for `std::setw`, RGBA-to-RGB image conversion fix, Genstruct chat template for local LLMs. | 🔄 Open |
 
 ---
 
 ### 💼 Featured Projects
 
-| Project | Description | Tech Stack | Repository |
-| :--- | :--- | :--- | :--- |
-| **[DocFlow](https://github.com/afnan-mojumder/DocFlow)** | Universal local-first document processing platform combining deterministic conversions (PDF, Office, Images, OCR) with zero-API-key local table & entity parsing, WebAssembly tools, and Bubblewrap sandboxing. | `Next.js 16` `React 19` `TypeScript` `FastAPI` `Python 3.12` `Bubblewrap` | [afnan-mojumder/DocFlow](https://github.com/afnan-mojumder/DocFlow) |
-| **[DistillEd](https://github.com/Nishmam12/DistillEd)** | Offline-first Flutter notebook and AI study platform featuring an Excalidraw-style canvas, shape recognition, palm rejection, vector/stroke erasing, and local Gemma/EmbeddingGemma on-device models. Verified with **1,380+ tests**. | `Flutter` `Dart` `Gemma` `EmbeddingGemma` `ML Kit` `Riverpod` | [Nishmam12/DistillEd](https://github.com/Nishmam12/DistillEd) |
-| **[The Committee (QuantAgent)](https://github.com/sharzilnfz/QuantAgent)** | Multi-agent quantitative paper-trading reference architecture with Alpaca ingestion, point-in-time safeguards (`TemporalGuard`), deterministic offline replay under a 3-second SLA, and fractional-Kelly volatility allocation. | `TypeScript` `Python` `Alpaca API` `PostgreSQL` | [sharzilnfz/QuantAgent](https://github.com/sharzilnfz/QuantAgent) |
-| **Explainable AI for IIoT Anomaly Detection** | Reproducible Edge-IIoTset benchmark study comparing deep anomaly detection models, evaluating KernelSHAP/LIME fidelity and coupling with SLMs (Qwen2.5) to synthesize grounded incident triage narratives. | `PyTorch` `SHAP` `LIME` `Qwen2.5-1.5B` `Edge-IIoTset` | *Academic Research* |
-| **[Wayfarer](https://github.com/Nishmam12/matha-noshto-game)** | Retro exploration game engine strictly constrained to a 1.44 MB floppy disk with automated build size-gate enforcement, custom RLE sprite compression, and resilient world generation. | `C99` `SDL2` `PowerShell` | [Nishmam12/matha-noshto-game](https://github.com/Nishmam12/matha-noshto-game) |
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[DriveClub Native](https://github.com/afnan-mojumder/DriveClub-Linux)** ⭐ | Native Linux port of a PS4 racing game: ELF loader running x86-64 code on the host, HLE of 57 system libraries, GCN → SPIR-V shader recompilation on Vulkan, artifact-free rendering at a steady 60 FPS. | `C++` `Vulkan 1.3` `SPIR-V` `SDL3` |
+| **[DistillEd](https://github.com/Nishmam12/DistillEd)** | Offline-first Android notebook and AI study app: Excalidraw-style canvas, shape recognition, palm rejection, and on-device Gemma/EmbeddingGemma for semantic search, RAG and transcription. **1,380+ tests.** | `Flutter` `Dart` `Riverpod` `Gemma` `ML Kit` |
+| **[Budget Kernel](https://github.com/Nishmam12/Fintech-Comp)** | *2026 Shenzhen FinTechathon.* A safe wallet for AI agents: a deterministic kernel authorises every spend against delegated grants, limits, expiry and revocation chains; settlement anchored on Base Sepolia. | `Python` `FastAPI` `PostgreSQL` `Next.js` |
+| **[Dhaka Bike Rider](https://github.com/afnan-mojumder/Uthao)** | Browser-based 3D motorcycle ride-hailing life-sim set in a Dhaka-inspired city; runs on desktop and Android Chrome. Built by a two-person team, each working with an AI coding agent. | `TypeScript` `Three.js` `Rapier` |
+| **DocFlow** | Free, local-first document platform with 22 tools: PDF/Office/image conversion, OCR, and key-free table and entity extraction, running in the browser via WebAssembly. | `Next.js` `React` `TypeScript` `FastAPI` |
+| **Social Scrape** | Desktop app that turns social-media links into a searchable local library with tags, notes, collections and export. Everything stays in SQLite on your machine. | `Tauri` `Python` `FastAPI` `SQLite` `Next.js` |
+| **[The Committee](https://github.com/sharzilnfz/QuantAgent)** | Multi-agent paper-trading system with point-in-time data discipline (`TemporalGuard`), deterministic offline replay under a 3-second SLA, and a fractional-Kelly allocator. | `TypeScript` `Python` `Alpaca API` |
+| **Explainable AI for IIoT Anomaly Detection** | Reproducible Edge-IIoTset study of deep anomaly detectors with KernelSHAP/LIME evaluation, plus SLM (Qwen2.5) incident-triage narratives grounded in SHAP attributions. | `PyTorch` `SHAP` `LIME` `Qwen2.5` |
+| **[Wayfarer](https://github.com/Nishmam12/matha-noshto-game)** | Exploration game that fits on a 1.44 MB floppy disk: C99 + static SDL2, no engine, with build-time size gating and RLE sprite baking. | `C99` `SDL2` |
 
 ---
 
