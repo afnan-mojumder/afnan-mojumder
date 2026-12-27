@@ -1,42 +1,7 @@
 {
   "username": "afnan-mojumder",
-  "generated_at": "2026-12-26T12:54:13.126945Z",
+  "generated_at": "2026-12-27T13:05:13.151187Z",
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 4,
-      "level": 1
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1854,21 +1819,26 @@
     },
     {
       "date": "2026-12-26",
-      "count": 102,
+      "count": 103,
       "level": 4
+    },
+    {
+      "date": "2026-12-27",
+      "count": 6,
+      "level": 1
     }
   ],
   "stats": {
-    "total_last_year": 1094,
-    "current_streak": 12,
+    "total_last_year": 1097,
+    "current_streak": 13,
     "longest_streak": 83,
     "best_day": {
       "date": "2026-12-26",
-      "count": 102,
+      "count": 103,
       "level": 4
     },
     "monthly_totals": {
-      "2025-12": 4,
+      "2025-12": 0,
       "2026-01": 8,
       "2026-02": 1,
       "2026-03": 0,
@@ -1880,7 +1850,7 @@
       "2026-09": 70,
       "2026-10": 299,
       "2026-11": 192,
-      "2026-12": 385
+      "2026-12": 392
     }
   }
 }
